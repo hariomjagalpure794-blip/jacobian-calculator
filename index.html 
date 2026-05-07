@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-UA-compatible" content="IE=edge">
+    <meta  name="viewport" content="width=device-width, initial-scale=1.
+    <title> shona's tic tac toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <nav>
+            u1>
+                <li>my tic tac toe.com</li>
+            </ul>
+        </nav>
+        <script src="script.js"></script>
+</body>
+</head>
+
